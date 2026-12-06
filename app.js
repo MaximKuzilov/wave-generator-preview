@@ -76,10 +76,10 @@
   const previewCaption = document.getElementById('preview-caption');
   const previewLink = document.getElementById('preview-link');
   const CAPTIONS = [
-    ['01 · Линейка береговых модулей на волноломе (концепт)', './technology.html'],
-    ['02 · Студийный концепт генератора и привода', './architecture.html'],
-    ['03 · CAD-разрез узлов берегового модуля', './simulation.html'],
-    ['04 · Береговой пилот на существующей пристани (концепт)', './economics.html']
+    ['01 · Размещение модулей на волноломе (концепт)', './technology.html'],
+    ['02 · Условная визуализация генератора и привода', './architecture.html'],
+    ['03 · Условный CAD-разрез берегового модуля', './simulation.html'],
+    ['04 · Размещение пилотного модуля на пристани (концепт)', './economics.html']
   ];
   if (previewRows.length && previewImgs.length) {
     const setPreview = (idx) => {

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="description" content="Гидродинамические и прочностные испытания цифрового прототипа волнового генератора: расчётные значения ТЗ и список материалов для проверки.">
+  <meta name="description" content="Гидродинамические и прочностные испытания цифрового прототипа волнового генератора: расчётные значения ТЗ и состав отчётных материалов.">
   <meta name="theme-color" content="#060c12">
   <title>Цифровые испытания · Волновой генератор</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -37,7 +37,7 @@
         <a href="./economics.html">Экономика</a>
       </nav>
       <div class="header-actions">
-        <a class="btn btn-accent" href="./economics.html#pilot">Инвесторам</a>
+        <a class="btn btn-accent" href="./economics.html#pilot">Пилотный проект</a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Открыть меню">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>
         </button>
@@ -53,7 +53,7 @@
       <a href="./simulation.html">Испытания <span>04</span></a>
       <a href="./economics.html">Экономика <span>05</span></a>
     </nav>
-    <p>Закрытый предпросмотр для инвесторов</p>
+    <p>Рабочий макет презентации</p>
   </div>
 
   <main id="main">
@@ -66,10 +66,10 @@
         </div>
         <p class="kicker">
           <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="2" y="2" width="12" height="12" stroke-width="1.4"/><path d="M2 8h12M8 2v12" stroke-width="1.2"/></svg>
-          Глава 03
+          Раздел 03
         </p>
-        <h1 class="display-h1">Цифровой <em>прототип</em></h1>
-        <p class="lead">Здесь собраны расчётные показатели эффективности из задания и перечень исходных инженерных файлов, которые дополнят раздел перед публикацией для инвесторов.</p>
+        <h1 class="display-h1">Испытания <em>цифрового прототипа</em></h1>
+        <p class="lead">Сводка расчётных показателей эффективности из технического задания и состав инженерных материалов, необходимых для технической экспертизы.</p>
       </div>
     </section>
 
@@ -79,7 +79,7 @@
           <div class="reveal">
             <p class="kicker">
               <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 13L6 8L9.5 10.5L14 4" stroke-width="1.5"/></svg>
-              Показатели модели
+              Расчётные показатели
             </p>
             <div class="sim-big-metrics">
               <div class="sim-metric">
@@ -91,17 +91,17 @@
                 <span>КПД за цикл волны</span>
               </div>
             </div>
-            <p class="lead" style="margin-top:24px">Оба числа относятся к цифровому прототипу по техническому заданию и не являются полевыми замерами. Подтверждение в море запланировано на этапе пилота.</p>
+            <p class="lead" style="margin-top:24px">Значения относятся к расчёту цифрового прототипа по ТЗ и требуют подтверждения натурными замерами на пилотном модуле.</p>
           </div>
 
           <div class="blueprint-slot reveal">
             <div class="blueprint-slot-head">
-              <span>CAD-разрез узлов</span>
-              <span>Слот под графики CFD / FEA</span>
+              <span>Условный CAD-разрез</span>
+              <span>Слот для графиков CFD / FEA</span>
             </div>
             <img src="./assets/module-cad.png" alt="Условный CAD-разрез берегового модуля" loading="eager">
             <div class="blueprint-slot-foot">
-              Вместо выдуманных кривых здесь оставлен слот под оригинальные экспорты гидродинамических и прочностных расчётов от инженерной команды.
+              Блок подготовлен под размещение оригинальных расчётных графиков гидродинамики и прочности из инженерных отчётов.
             </div>
           </div>
         </div>
@@ -114,50 +114,50 @@
           <div>
             <p class="kicker">
               <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 4h12M2 8h8M2 12h10" stroke-width="1.5"/></svg>
-              Состав отчёта
+              Состав отчётности
             </p>
-            <h2 class="display-h2">Материалы для проверки</h2>
+            <h2 class="display-h2">Перечень материалов для экспертизы</h2>
           </div>
-          <p class="lead">Четыре пункта из технического задания, которые закрывают вопросы технического due diligence без домыслов.</p>
+          <p class="lead">Четыре обязательных блока данных, предусмотренных техническим заданием для верификации цифровой модели.</p>
         </div>
 
         <div class="data-table-wrap reveal">
           <table class="data-table">
             <thead>
               <tr>
-                <th>Пункт ТЗ</th>
+                <th>Параметр ТЗ</th>
                 <th>Текущий статус</th>
-                <th>Что добавляется на следующей итерации</th>
+                <th>Необходимые исходные материалы</th>
               </tr>
             </thead>
             <tbody>
               <tr>
                 <td>Пиковый КПД 91% и цикл 89,9%</td>
-                <td>Указаны как расчётные значения задания.</td>
-                <td>Определение входной и выходной энергии, формула КПД и графики мощности по фазе волны.</td>
+                <td>Зафиксированы как расчётные значения ТЗ.</td>
+                <td>Определение входной и выходной энергии, методика расчёта КПД и графики мощности по фазе волны.</td>
               </tr>
               <tr>
                 <td>Эффективность на разных волнах</td>
-                <td>Слот подготовлен, выдуманные таблицы исключены.</td>
-                <td>Матрица выработки по высотам (Hs) и периодам (Tp) волн для целевой акватории.</td>
+                <td>Ожидаются исходные таблицы расчётов.</td>
+                <td>Матрица выработки по значимым высотам (Hs) и периодам (Tp) волн для целевой акватории.</td>
               </tr>
               <tr>
                 <td>Прочностные расчёты</td>
-                <td>Заложена проверка стоек и креплений к пристани.</td>
-                <td>Эпюры напряжений и деформаций, запас прочности в рабочем и штормовом режимах.</td>
+                <td>Требуется публикация отчёта FEA.</td>
+                <td>Поля напряжений и деформаций, коэффициенты запаса прочности направляющих и креплений в шторм.</td>
               </tr>
               <tr>
-                <td>Использованное ПО</td>
-                <td>Не указывается до подтверждения командой.</td>
-                <td>Названия и версии расчётных пакетов CFD / FEA, параметры сетки и граничных условий.</td>
+                <td>Расчётное ПО</td>
+                <td>Уточняется у инженерной команды.</td>
+                <td>Наименования и версии пакетов CFD / FEA, параметры расчётной сетки и граничных условий.</td>
               </tr>
             </tbody>
           </table>
         </div>
 
         <div class="chapter-nav">
-          <a class="btn btn-outline-light" href="./architecture.html">← Устройство</a>
-          <a class="btn btn-accent" href="./economics.html">Далее: Экономика <span class="arr">→</span></a>
+          <a class="btn btn-outline-light" href="./architecture.html">← Устройство модуля</a>
+          <a class="btn btn-accent" href="./economics.html">Далее: Экономика и пилот <span class="arr">→</span></a>
         </div>
       </div>
     </section>
@@ -166,8 +166,8 @@
   <footer class="site-footer">
     <div class="wrap">
       <div class="footer-bottom">
-        <span>Волновой генератор · Глава 03 «Испытания»</span>
-        <span>Закрытый предпросмотр · Требуются оригинальные отчёты расчётов</span>
+        <span>Волновой генератор · Раздел 03 «Испытания»</span>
+        <span>Закрытый предпросмотр · Ожидаются оригинальные отчёты расчётов</span>
       </div>
     </div>
   </footer>

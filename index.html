@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="description" content="Береговая волновая электростанция: цикл преобразования волны, устройство модуля, цифровые расчёты и экономика пилота.">
+  <meta name="description" content="Береговая волновая электростанция: принцип работы, устройство модуля, цифровые расчёты и экономические параметры.">
   <meta name="theme-color" content="#060c12">
   <title>Волновой генератор · береговая электростанция</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -41,7 +41,7 @@
       </nav>
 
       <div class="header-actions">
-        <a class="btn btn-accent" href="./economics.html#pilot">Инвесторам</a>
+        <a class="btn btn-accent" href="./economics.html#pilot">Пилотный проект</a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Открыть меню">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
             <path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="2" stroke-linecap="square"/>
@@ -59,28 +59,23 @@
       <a href="./simulation.html">Испытания <span>04</span></a>
       <a href="./economics.html">Экономика <span>05</span></a>
     </nav>
-    <p>Закрытый предпросмотр для инвесторов</p>
+    <p>Рабочий макет презентации</p>
   </div>
 
   <main id="main">
-    <!-- Signature Interactive Stage: CAD Split-Curtain + Multi-Layer Ocean Canvas -->
     <section class="scene" id="top" aria-label="Устройство и цикл работы берегового модуля">
       <div class="stage">
         <div class="cam" aria-hidden="true">
           <img class="cam-studio" src="./assets/module-studio-hd.jpg" alt="">
           <img class="cam-cad" src="./assets/module-cad.png" alt="">
           <svg class="cam-vector" viewBox="0 0 1376 768" fill="none">
-            <!-- Vertical engineering axis lines (infinite crispness via non-scaling-stroke) -->
             <line x1="721" y1="70" x2="721" y2="660" stroke="rgba(45,212,191,0.34)" stroke-width="1" stroke-dasharray="10 6"/>
             <line x1="612" y1="210" x2="612" y2="620" stroke="rgba(45,212,191,0.22)" stroke-width="1" stroke-dasharray="6 8"/>
             <line x1="828" y1="210" x2="828" y2="620" stroke="rgba(45,212,191,0.22)" stroke-width="1" stroke-dasharray="6 8"/>
-            <!-- Generator stator precision reticle -->
             <circle cx="696" cy="144" r="54" stroke="rgba(45,212,191,0.45)" stroke-width="1" stroke-dasharray="4 4"/>
             <circle cx="826" cy="156" r="46" stroke="rgba(45,212,191,0.35)" stroke-width="1" stroke-dasharray="3 5"/>
             <path d="M686 144h20M696 134v20" stroke="#2dd4bf" stroke-width="1.2"/>
-            <!-- Drive screw precision ticks -->
             <path d="M708 280h26M708 330h26M708 380h26M708 430h26M708 480h26" stroke="rgba(45,212,191,0.45)" stroke-width="1"/>
-            <!-- Float datum line -->
             <line x1="430" y1="622" x2="985" y2="622" stroke="rgba(45,212,191,0.4)" stroke-width="1" stroke-dasharray="12 6"/>
           </svg>
           <div class="scan-line"><span class="scan-tag">CAD 1:1</span></div>
@@ -112,13 +107,13 @@
                 <path d="M8 1.5L14.5 8L8 14.5L1.5 8Z" stroke-width="1.4"/>
                 <circle cx="8" cy="8" r="2" fill="currentColor"/>
               </svg>
-              Береговая волновая электростанция
+              Проект береговой электростанции
             </p>
-            <h1 class="display-h1" id="hero-title">Энергия волны у&nbsp;<em>готового причала</em></h1>
-            <p class="lead">Поплавок принимает вертикальный ход воды, прямой привод передаёт усилие генератору. Модуль крепится к существующей пристани и собран из 5–7 основных элементов.</p>
+            <h1 class="display-h1" id="hero-title">Береговой <em>волновой</em> генератор</h1>
+            <p class="lead">Модуль преобразует вертикальное движение поплавка у пристани в электроэнергию. Конструкция включает 5–7 основных элементов и монтируется на существующую гидротехническую стенку.</p>
             <div class="hero-cta-row">
-              <a class="btn btn-accent" href="#cycle" data-go="0">Смотреть цикл <span class="arr">→</span></a>
-              <a class="btn btn-outline-light" href="./economics.html">Экономика проекта</a>
+              <a class="btn btn-accent" href="#cycle" data-go="0">Принцип работы <span class="arr">→</span></a>
+              <a class="btn btn-outline-light" href="./economics.html">Экономические параметры</a>
             </div>
           </div>
         </div>
@@ -127,39 +122,39 @@
           <article class="ch" data-ch="0">
             <div class="wrap">
               <p class="ch-count"><b>01 / 05</b><span>Волна</span></p>
-              <h2>Волна поднимает воду у&nbsp;стенки</h2>
-              <p>У причала набегающий фронт создаёт регулярный вертикальный ход. Бетонная стенка работает готовым основанием, поэтому морской фундамент не нужен.</p>
+              <h2>Прибрежное волнение</h2>
+              <p>Вертикальное смещение уровня воды у бетонной стенки причала формирует рабочий ход. Существующая пристань используется как несущее основание без строительства морского фундамента.</p>
             </div>
           </article>
           <article class="ch" data-ch="1">
             <div class="wrap">
               <p class="ch-count"><b>02 / 05</b><span>Поплавок</span></p>
-              <h2>Поплавок забирает импульс волны</h2>
-              <p>Корпус движется по вертикали вместе с поверхностью воды и передаёт усилие на центральный шток. Геометрия подбирается под высокий отбор энергии.</p>
+              <h2>Отбор энергии волны</h2>
+              <p>Поплавок перемещается вертикально вслед за уровнем воды и передаёт усилие на центральный шток. Форма корпуса рассчитывается под высокий коэффициент передачи энергии.</p>
             </div>
           </article>
           <article class="ch" data-ch="2">
             <div class="wrap">
               <p class="ch-count"><b>03 / 05</b><span>Привод</span></p>
-              <h2>Прямой привод без гидравлики</h2>
-              <p>Механический узел передаёт усилие напрямую на вал генератора. Меньше звеньев в цепи означает ниже потери и проще обслуживание.</p>
+              <h2>Механическая передача</h2>
+              <p>Привод передаёт поступательное усилие от поплавка на генератор без промежуточного гидравлического контура, сокращая число подвижных узлов и механические потери.</p>
               <div class="ch-stat"><strong>98%</strong><span>расчётный КПД привода по ТЗ</span></div>
             </div>
           </article>
           <article class="ch" data-ch="3">
             <div class="wrap">
               <p class="ch-count"><b>04 / 05</b><span>Генератор</span></p>
-              <h2>Генератор выше зоны прибоя</h2>
-              <p>Герметичный корпус стоит над водой на верхнем поясе стоек. Пиковый расчётный КПД всей цепочки в цифровой модели достигает 91%.</p>
+              <h2>Генерация электроэнергии</h2>
+              <p>Герметичный генератор установлен выше зоны прибоя на верхнем поясе направляющих. Пиковый расчётный КПД всей системы в цифровой модели составляет 91%.</p>
               <div class="ch-stat"><strong>94%</strong><span>расчётный КПД генератора по ТЗ</span></div>
             </div>
           </article>
           <article class="ch" data-ch="4">
             <div class="wrap">
               <p class="ch-count"><b>05 / 05</b><span>Направляющие</span></p>
-              <h2>Шторм держат две стойки</h2>
-              <p>Массивные направляющие ведут поплавок по траектории и принимают боковой удар. В шторм модуль переводится в защитное положение.</p>
-              <div class="ch-stat"><strong>20+</strong><span>лет заявленного ресурса</span></div>
+              <h2>Противоштормовая защита</h2>
+              <p>Две вертикальные направляющие фиксируют траекторию хода, воспринимают боковую нагрузку и обеспечивают перевод поплавка в защищённое положение при шторме.</p>
+              <div class="ch-stat"><strong>20+</strong><span>лет расчётного ресурса</span></div>
             </div>
           </article>
         </div>
@@ -176,14 +171,13 @@
             <div class="dock-tools">
               <button class="dock-btn" id="cad-toggle" type="button" aria-pressed="false">CAD-разрез</button>
               <button class="dock-btn is-storm" id="storm-toggle" type="button" aria-pressed="false">Шторм</button>
-              <span class="dock-note">Концепт-рендер · под замену на CAD</span>
+              <span class="dock-note">Условный рендер · под замену на CAD</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Coastal Infrastructure -->
     <section class="section section-dark-2" aria-labelledby="coastal-title">
       <div class="wrap">
         <div class="section-head reveal">
@@ -192,40 +186,39 @@
               <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
                 <path d="M2 12h12M4 12V6l4-3 4 3v6" stroke-width="1.4" stroke-linejoin="miter"/>
               </svg>
-              Размещение на берегу
+              Размещение на пристани
             </p>
-            <h2 class="display-h2" id="coastal-title">Ставится там, где уже есть пристань</h2>
+            <h2 class="display-h2" id="coastal-title">Крепление к существующей стенке</h2>
           </div>
-          <p class="lead">Модуль крепится к существующему причалу или волнолому. Это снимает самую дорогую статью морской энергетики: глубоководные сваи и подводный кабель.</p>
+          <p class="lead">Установка на действующий причал или волнолом исключает устройство глубоководных фундаментов и прокладку длинных подводных кабельных линий.</p>
         </div>
 
         <div class="coastal-grid reveal">
           <figure class="coastal-media">
-            <img src="./assets/hero-desktop.jpg" alt="Концепт берегового модуля на бетонной пристани" loading="lazy">
-            <figcaption class="coastal-cap">Концепт-визуализация · временный ассет</figcaption>
+            <img src="./assets/hero-desktop.jpg" alt="Условная визуализация модуля на бетонной пристани" loading="lazy">
+            <figcaption class="coastal-cap">Условная визуализация · временный материал</figcaption>
           </figure>
           <div class="coastal-list">
             <div class="coastal-item">
               <span class="coastal-item-idx">01</span>
-              <h3>Без морских фундаментов</h3>
-              <p>Несущей опорой служит готовая гидротехническая стенка порта или мола.</p>
+              <h3>Опора без свай</h3>
+              <p>Несущим основанием выступает существующая стенка порта, причала или волнолома.</p>
             </div>
             <div class="coastal-item">
               <span class="coastal-item-idx">02</span>
-              <h3>Обслуживание с берега</h3>
-              <p>Инженеры подходят к генератору и приводу с пристани, без судов и водолазов.</p>
+              <h3>Обслуживание с причала</h3>
+              <p>Регламентный осмотр генератора и привода выполняется с берега, без привлечения морского флота.</p>
             </div>
             <div class="coastal-item">
               <span class="coastal-item-idx">03</span>
-              <h3>Линейное масштабирование</h3>
-              <p>Мощность станции набирается установкой одинаковых модулей вдоль волнолома.</p>
+              <h3>Модульная компоновка</h3>
+              <p>Установленная мощность масштабируется размещением однотипных модулей вдоль береговой стенки.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Model Figures on Cold Limestone -->
     <section class="section section-stone" aria-labelledby="figs-title">
       <div class="wrap">
         <div class="section-head reveal">
@@ -237,42 +230,41 @@
               </svg>
               Цифровая модель
             </p>
-            <h2 class="display-h2" id="figs-title">Расчётные показатели ТЗ</h2>
+            <h2 class="display-h2" id="figs-title">Расчётные показатели</h2>
           </div>
-          <p class="lead">Цифры приведены по техническому заданию и цифровым расчётам. Полевые замеры в море запланированы на этапе берегового пилота.</p>
+          <p class="lead">Приведённые значения взяты из технического задания и относятся к цифровой модели. Подтверждение в натурных условиях предусмотрено программой пилота.</p>
         </div>
 
         <div class="figs">
           <div class="fig reveal">
             <strong>91<small>%</small></strong>
-            <h3>Пиковый КПД модели</h3>
-            <p>Мгновенное значение эффективности в рабочей фазе волны.</p>
+            <h3>Пиковый мгновенный КПД</h3>
+            <p>Максимальное расчётное значение эффективности в рабочей фазе волны.</p>
           </div>
           <div class="fig reveal">
             <strong>89,9<small>%</small></strong>
             <h3>КПД за цикл волны</h3>
-            <p>Среднее значение за полный подъём и спуск поплавка.</p>
+            <p>Среднее расчётное значение за полный цикл подъёма и опускания поплавка.</p>
           </div>
           <div class="fig reveal">
             <strong>5–7</strong>
-            <h3>Основных элементов</h3>
-            <p>Генератор, привод, поплавок, направляющие и крепление к пристани.</p>
+            <h3>Элементов конструкции</h3>
+            <p>Генератор, привод, поплавок, направляющие с защитой и крепление к пристани.</p>
           </div>
           <div class="fig reveal">
             <strong>20+</strong>
             <h3>Лет ресурса</h3>
-            <p>Заявленный срок эксплуатации при морском исполнении узлов.</p>
+            <p>Заявленный срок службы конструкции при морском исполнении узлов.</p>
           </div>
         </div>
 
         <div class="figs-note reveal">
-          <p>Методику расчётов, параметры волн и использованное ПО добавим напрямую из отчётов инженерной команды.</p>
+          <p>Методика расчётов, параметры расчётных волн и перечень использованного ПО дополняются из инженерных отчётов.</p>
           <a class="btn btn-dark" href="./simulation.html">Цифровые испытания <span class="arr">→</span></a>
         </div>
       </div>
     </section>
 
-    <!-- Architectural Split-Index Chapters -->
     <section class="section section-dark" aria-labelledby="chapters-title">
       <div class="wrap">
         <div class="section-head reveal">
@@ -281,11 +273,11 @@
               <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
                 <path d="M2 4h12M2 8h8M2 12h10" stroke-width="1.5"/>
               </svg>
-              Материалы презентации
+              Разделы документации
             </p>
-            <h2 class="display-h2" id="chapters-title">Четыре главы для инвестора</h2>
+            <h2 class="display-h2" id="chapters-title">Техническое и финансовое описание</h2>
           </div>
-          <p class="lead">Наведите на раздел, чтобы сменить превью, или откройте полную страницу главы с таблицами и деталями.</p>
+          <p class="lead">Подробные материалы по каждому блоку технического задания вынесены на отдельные страницы.</p>
         </div>
 
         <div class="index-grid reveal">
@@ -294,7 +286,7 @@
               <span class="index-num">01</span>
               <div>
                 <h3>Технология и сравнение</h3>
-                <p>Сопоставление с солнечными панелями и ветрогенераторами по КПД, конструкции, ресурсу и стоимости киловатта.</p>
+                <p>Сравнение с солнечными панелями и ветрогенераторами по КПД, конструкции, ресурсу и оценке затрат.</p>
               </div>
               <span class="index-arrow" aria-hidden="true">→</span>
             </a>
@@ -302,7 +294,7 @@
               <span class="index-num">02</span>
               <div>
                 <h3>Устройство модуля</h3>
-                <p>Генератор (94% по ТЗ), прямой привод (98% по ТЗ), поплавок, направляющие с защитой и пристань.</p>
+                <p>Конструкция генератора (94% по ТЗ), привода (98% по ТЗ), поплавка, направляющих и опоры.</p>
               </div>
               <span class="index-arrow" aria-hidden="true">→</span>
             </a>
@@ -310,7 +302,7 @@
               <span class="index-num">03</span>
               <div>
                 <h3>Цифровые испытания</h3>
-                <p>Гидродинамика, прочность и список инженерных отчётов, которые закрывают техническую проверку.</p>
+                <p>Гидродинамические и прочностные показатели модели, состав исходных расчётных материалов.</p>
               </div>
               <span class="index-arrow" aria-hidden="true">→</span>
             </a>
@@ -318,7 +310,7 @@
               <span class="index-num">04</span>
               <div>
                 <h3>Экономика и пилот</h3>
-                <p>Рынок ВИЭ, сверка диапазонов себестоимости и программа замеров на первом береговом модуле.</p>
+                <p>Оценка рынка, сверка диапазонов себестоимости и задачи первого берегового модуля.</p>
               </div>
               <span class="index-arrow" aria-hidden="true">→</span>
             </a>
@@ -326,21 +318,20 @@
 
           <div class="index-stage">
             <div class="index-media">
-              <img class="is-active" src="./assets/coastal-pier-wide.jpg" alt="Концепт линии модулей вдоль волнолома" loading="eager">
-              <img src="./assets/studio-generator.jpg" alt="Концепт генератора и механического привода" loading="eager">
-              <img src="./assets/module-cad.png" alt="CAD-разрез берегового модуля" loading="eager">
-              <img src="./assets/hero-desktop.jpg" alt="Концепт модуля на бетонной пристани" loading="eager">
+              <img class="is-active" src="./assets/coastal-pier-wide.jpg" alt="Условная схема размещения модулей на волноломе" loading="eager">
+              <img src="./assets/studio-generator.jpg" alt="Условная визуализация генератора и привода" loading="eager">
+              <img src="./assets/module-cad.png" alt="Условный CAD-разрез берегового модуля" loading="eager">
+              <img src="./assets/hero-desktop.jpg" alt="Условная визуализация модуля на бетонной пристани" loading="eager">
             </div>
             <div class="index-stage-foot">
-              <span id="preview-caption">01 · Линейка береговых модулей на волноломе (концепт)</span>
-              <a id="preview-link" href="./technology.html">Открыть главу →</a>
+              <span id="preview-caption">01 · Размещение модулей на волноломе (концепт)</span>
+              <a id="preview-link" href="./technology.html">Открыть раздел →</a>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Economics Deep Marine Slate Band -->
     <section class="section section-slate" aria-labelledby="econ-title">
       <div class="wrap">
         <div class="section-head reveal">
@@ -350,12 +341,12 @@
                 <path d="M2 13L6 8L9.5 10.5L14 4" stroke-width="1.5"/>
                 <path d="M11 4h3v3" stroke-width="1.5"/>
               </svg>
-              Экономика и пилот
+              Экономические параметры
             </p>
-            <h2 class="display-h2" id="econ-title">Ориентиры, которые проверит пилот</h2>
+            <h2 class="display-h2" id="econ-title">Предварительные оценки и пилот</h2>
           </div>
           <div class="section-head-right">
-            <p class="lead">Первый модуль на выбранной пристани даёт фактическую выработку и реальную смету до запуска серии.</p>
+            <p class="lead">Испытание пилотного модуля на выбранной пристани позволяет зафиксировать фактическую выработку и уточнить смету до серийного выпуска.</p>
             <a class="btn btn-accent" href="./economics.html#pilot">Программа пилота <span class="arr">→</span></a>
           </div>
         </div>
@@ -363,20 +354,20 @@
         <div class="econ-top reveal">
           <div class="econ-big">
             <strong>$50–150</strong>
-            <span>за кВт установленной мощности, предварительная оценка ТЗ</span>
+            <span>предварительная оценка за кВт установленной мощности (по ТЗ)</span>
           </div>
           <div class="econ-big">
             <strong>3–5 лет</strong>
-            <span>ориентир срока окупаемости, предварительная оценка ТЗ</span>
+            <span>расчётный ориентир срока окупаемости (по ТЗ)</span>
           </div>
         </div>
 
         <div class="econ-why reveal">
-          <p>В техническом задании приведены два диапазона себестоимости: $50–100 (блок 1) и $50–150 за кВт (блок 2). Оба значения предварительные. Единую модель CAPEX и OPEX сформирует смета пилотного образца с учётом монтажа и подключения к сети.</p>
+          <p>В исходном задании указаны два диапазона удельной стоимости: $50–100 (блок 1) и $50–150 за кВт (блок 2). Итоговая структура CAPEX и OPEX определяется сметой пилотного образца с учётом монтажа и технологического присоединения.</p>
           <ol class="econ-steps">
-            <li><div><b>Фактическая выработка</b>Замер КПД на разных высотах и периодах волн в реальной акватории.</div></li>
-            <li><div><b>Штормовые нагрузки</b>Проверка направляющих, креплений к пристани и защитного режима.</div></li>
-            <li><div><b>Подтверждение сметы</b>Реальная цена киловатта и расчёт окупаемости под местный тариф.</div></li>
+            <li><div><b>Выработка</b>Измерение фактического КПД при различных высотах и периодах волн.</div></li>
+            <li><div><b>Штормовые нагрузки</b>Проверка направляющих, анкерных креплений и режима защиты.</div></li>
+            <li><div><b>Фактическая смета</b>Уточнение стоимости киловатта и расчёт окупаемости под тариф площадки.</div></li>
           </ol>
         </div>
       </div>
@@ -395,14 +386,14 @@
             </span>
             <span class="brand-text">
               <span class="brand-title">Волновой генератор</span>
-              <span class="brand-sub">инвестиционный макет</span>
+              <span class="brand-sub">рабочий макет</span>
             </span>
           </a>
-          <p>Статический прототип презентации береговой электростанции. Изображения узлов являются концептами и подготовлены к замене на CAD и фото модели.</p>
+          <p>Статический прототип презентации. Визуализации оборудования носят условный характер и подлежат замене на CAD-рендеры и фотографии опытного образца.</p>
         </div>
 
         <div class="footer-links">
-          <span class="footer-links-title">Главы</span>
+          <span class="footer-links-title">Разделы</span>
           <a href="./technology.html">01 · Технология и сравнение</a>
           <a href="./architecture.html">02 · Устройство модуля</a>
           <a href="./simulation.html">03 · Цифровые испытания</a>
@@ -411,15 +402,15 @@
 
         <div class="footer-links">
           <span class="footer-links-title">Навигация</span>
-          <a href="#top">Наверх</a>
-          <a href="#cycle">Интерактивный цикл</a>
-          <a href="./economics.html#pilot">План пилота</a>
+          <a href="#top">К началу страницы</a>
+          <a href="#cycle">Цикл работы</a>
+          <a href="./economics.html#pilot">Программа пилота</a>
         </div>
       </div>
 
       <div class="footer-bottom">
         <span>Закрытый предпросмотр · noindex, nofollow</span>
-        <span>Расчётные показатели из технического задания</span>
+        <span>Предварительные расчётные показатели по техническому заданию</span>
       </div>
     </div>
   </footer>
