@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Интерактивная презентация проекта береговой волновой электростанции.">
+<meta name="theme-color" content="#091718">
+<title>Волновой генератор — презентация проекта</title>
+<link rel="stylesheet" href="./style.css">
+<script src="./main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<header class="header">
+<div class="shell bar">
+<a class="brand" href="#start"><svg viewBox="0 0 42 32" width="36" height="28" fill="none" aria-hidden="true"><path d="M2 14c7 0 9-9 16-9 8 0 9 9 16 9h6M2 24c7 0 9-9 16-9 8 0 9 9 16 9h6" stroke="currentColor" stroke-width="2.5"/></svg><span>Волновой<br>генератор</span></a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="nav">Меню</button>
+<nav id="nav" aria-label="Разделы презентации"><a href="#technology">Технология</a><a href="#module">Устройство</a><a href="#tests">Испытания</a><a class="nav-cta" href="#investment">Инвесторам</a></nav>
+</div>
+</header>
+<main id="main">
+<section class="hero" id="start" aria-labelledby="title">
+<div class="hero-visual" aria-hidden="true"></div>
+<div class="shell hero-body">
+<p class="eyebrow"><span></span> Проект береговой электростанции</p>
+<h1 id="title">Энергия<br><em>морской волны.</em></h1>
+<p class="intro">Волновой генератор у причала. Поплавок передаёт движение волны на привод, а генератор преобразует его в электричество.</p>
+<div class="actions"><a class="button primary" href="#module">Смотреть устройство</a><a class="button ghost" href="#tests">Расчётные показатели</a></div>
+</div>
+<div class="shell hero-bottom">
+<p class="caption">Концепт-иллюстрация · ИИ</p>
+<div class="metrics" aria-label="Предварительные показатели">
+<div><strong>91<span>%</span></strong><p>Пиковый КПД модели</p></div>
+<div><strong>89,9<span>%</span></strong><p>КПД за цикл волны</p></div>
+<div><strong>5–7</strong><p>Элементов конструкции</p></div>
+</div>
+<p class="note">Показатели приведены по брифу проекта.</p>
+</div>
+</section>
+<section class="section light" id="technology">
+<div class="shell section-grid">
+<div><p class="eyebrow"><span></span> Технология</p><h2>От движения волны<br>к электричеству</h2></div>
+<div><p class="lead">Модуль использует вертикальное движение поплавка вдоль направляющих. Привод передаёт движение генератору. Опорой служит пристань.</p>
+<details><summary>Сравнение с солнцем и ветром</summary><div class="detail-body compare"><div><h3>Солнце</h3><p>Выработка зависит от освещённости и суточного цикла.</p></div><div><h3>Ветер</h3><p>Выработка зависит от местного ветрового режима.</p></div><div><h3>Волны</h3><p>Выработка зависит от высоты и периода волн на площадке.</p></div><p>Для корректного сравнения нужны данные годовой выработки и полной стоимости электроэнергии для сопоставимых площадок.</p></div></details>
+</div>
+</div>
+</section>
+<section class="section module" id="module">
+<div class="shell">
+<p class="eyebrow"><span></span> Устройство</p><h2>Анатомия модуля</h2>
+<div class="module-grid">
+<figure class="scheme" aria-labelledby="scheme-caption">
+<svg viewBox="0 0 640 410" role="img" aria-label="Поплавок движется по направляющим у пристани и передаёт движение приводу и генератору">
+<defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#264446" stroke-width="1"/></pattern></defs>
+<rect width="640" height="410" fill="url(#grid)"/>
+<g data-part="pier"><path d="M360 195h248v183H360z" fill="#263d40" stroke="#769294"/><path d="M360 216h248M381 240v118m28-118v118m28-118v118m28-118v118m28-118v118m28-118v118m28-118v118m28-118v118" stroke="#4c6667"/></g>
+<g class="water"><path d="M-120 305q40-20 80 0t80 0t80 0t80 0t80 0t80 0v105h-480z" fill="#19383a" stroke="#568f90" stroke-width="2"/></g>
+<g data-part="guide"><path d="M305 120h35v217h-35zm-89 0h22v217h-22z" fill="#4a6668" stroke="#a2c2c1" stroke-width="2"/><path d="M340 161h70v33h-70m0 62h55v22h-55" fill="#384e51" stroke="#89a2a3" stroke-width="2"/></g>
+<g data-part="float" class="moving"><path d="M90 280l44-33h145l-29 33zm0 0h160v40H108zm160 0 29-33v37l-29 36z" fill="#80aba4" stroke="#c6ded2" stroke-width="2"/><path d="M112 302h132" stroke="#d7f490" stroke-width="5"/></g>
+<g data-part="drive"><path d="M254 122h39v96h-39z" fill="#658783" stroke="#a2c2c1" stroke-width="2"/><path class="moving" d="M273 192v72" stroke="#d3ece2" stroke-width="9"/></g>
+<g data-part="generator" class="selected"><path d="M200 86l32-24h108l-24 24zm0 0h116v53H200zm116 0 24-24v54l-24 23" fill="#698986" stroke="#a2c2c1" stroke-width="2"/><path d="M223 105h68m-68 12h68" stroke="#102929" stroke-width="4"/></g>
+</svg>
+<figcaption id="scheme-caption">Схема принципа работы · условная геометрия</figcaption>
+</figure>
+<div class="module-panel">
+<p>Выберите узел, чтобы подсветить его на схеме.</p>
+<div class="parts" aria-label="Узлы модуля">
+<button type="button" data-select="generator" aria-pressed="true">Генератор</button><button type="button" data-select="drive" aria-pressed="false">Привод</button><button type="button" data-select="float" aria-pressed="false">Поплавок</button><button type="button" data-select="guide" aria-pressed="false">Направляющие</button><button type="button" data-select="pier" aria-pressed="false">Пристань</button>
+</div>
+<div id="part-description" aria-live="polite"><h3>Генератор</h3><p>Преобразует механическую энергию в электрическую. КПД по брифу проекта — 94%.</p></div>
+<button class="motion-button" type="button" aria-pressed="false">Запустить демонстрацию</button>
+</div>
+</div>
+</div>
+</section>
+<section class="section light" id="tests">
+<div class="shell section-grid">
+<div><p class="eyebrow"><span></span> Цифровой прототип</p><h2>Что показали<br>расчёты</h2><p class="lead">Гидродинамика и прочность конструкции оцениваются отдельно. В брифе приведены два значения КПД для цифрового прототипа.</p></div>
+<div>
+<div class="test-values"><div><span>Пиковый мгновенный КПД</span><strong>91%</strong></div><div><span>КПД за цикл волны</span><strong>89,9%</strong></div></div>
+<details><summary>Методика и материалы испытаний</summary><div class="detail-body"><p>Для проверки результатов нужны условия расчёта, определение входной и выходной энергии, параметры волн, название ПО и оригинальные отчёты. В приложенных материалах этих данных нет.</p><p>Отчёт по прочности должен показать расчётные нагрузки, напряжения и запас прочности направляющих и креплений.</p></div></details>
+</div>
+</div>
+</section>
+<section class="section investment" id="investment">
+<div class="shell section-grid">
+<div><p class="eyebrow"><span></span> Инвесторам</p><h2>От модели<br>к береговому пилоту</h2><p class="lead">Пилот на выбранной площадке позволит измерить выработку в реальных условиях и уточнить экономику модуля.</p></div>
+<div>
+<details open><summary>Экономика проекта</summary><div class="detail-body"><p>В брифе указаны предварительные диапазоны $50–100 и $50–150 за кВт и ориентир окупаемости 3–5 лет. Для инвестмодели нужно уточнить состав затрат и проверить прогноз на конкретной площадке.</p></div></details>
+<details><summary>Коммерческий сценарий</summary><div class="detail-body"><p>Приоритетные сценарии для оценки — установка у портовых сооружений и снабжение прибрежных объектов. Объём доступного рынка зависит от числа подходящих площадок, ресурса волн и условий подключения.</p></div></details>
+<details><summary>Что проверит пилот</summary><div class="detail-body"><p>Выработку при разных режимах волн, фактическое время работы, нагрузку при шторме, затраты на монтаж и обслуживание. Эти данные нужны для решения о масштабировании.</p></div></details>
+</div>
+</div>
+</section>
+</main>
+<footer><div class="shell footer"><span>Волновой генератор</span><span>Прототип презентации</span><a href="#start">К началу</a></div></footer>
+</body>
+</html>
