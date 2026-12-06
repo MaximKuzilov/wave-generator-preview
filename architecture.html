@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Устройство генератора и берегового модуля волновой электростанции из 5–7 элементов.">
+  <meta name="theme-color" content="#060c12">
+  <title>Устройство модуля · Волновой генератор</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Unbounded:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header">
+    <div class="header-bar">
+      <a class="brand" href="./index.html" aria-label="Волновой генератор, главная">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <path d="M2 10c3.5 0 5-5 10-5s6.5 5 10 5M2 17c3.5 0 5-5 10-5s6.5 5 10 5" stroke="currentColor" stroke-width="2" stroke-linecap="square"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">Волновой генератор</span>
+          <span class="brand-sub">устройство</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Разделы">
+        <a href="./index.html">Главная</a>
+        <a href="./technology.html">Технология</a>
+        <a href="./architecture.html" aria-current="page">Устройство</a>
+        <a href="./simulation.html">Испытания</a>
+        <a href="./economics.html">Экономика</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-accent" href="./economics.html#pilot">Инвесторам</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Открыть меню">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer">
+    <nav aria-label="Мобильное меню">
+      <a href="./index.html">Главная <span>01</span></a>
+      <a href="./technology.html">Технология <span>02</span></a>
+      <a href="./architecture.html">Устройство <span>03</span></a>
+      <a href="./simulation.html">Испытания <span>04</span></a>
+      <a href="./economics.html">Экономика <span>05</span></a>
+    </nav>
+    <p>Закрытый предпросмотр для инвесторов</p>
+  </div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <div class="breadcrumb">
+          <a href="./index.html">Главная</a>
+          <span>/</span>
+          <span>Устройство</span>
+        </div>
+        <p class="kicker">
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="2" y="2" width="12" height="12" stroke-width="1.4"/><rect x="6" y="6" width="4" height="4" fill="currentColor"/></svg>
+          Глава 02
+        </p>
+        <h1 class="display-h1">Генератор и&nbsp;<em>береговой модуль</em></h1>
+        <p class="lead">Станция состоит из 5–7 основных элементов. Ниже разобраны два уровня конструкции из задания: электромеханический узел и компоновка модуля на пристани.</p>
+      </div>
+    </section>
+
+    <section class="section section-dark-2" id="generator">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="kicker">
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="5" stroke-width="1.4"/><path d="M8 1v3M8 12v3M1 8h3M12 8h3" stroke-width="1.4"/></svg>
+              Узел 01
+            </p>
+            <h2 class="display-h2">Генератор и привод</h2>
+          </div>
+          <p class="lead">Генератор вынесен в герметичный корпус над уровнем прибоя. Обмотки защищены от прямого захлёста, а обслуживающий персонал получает доступ прямо с причала.</p>
+        </div>
+
+        <figure class="studio-banner reveal">
+          <img src="./assets/studio-generator.jpg" alt="Концепт узла генератора и механического привода" loading="eager">
+          <figcaption class="studio-banner-caption">
+            <span>Условный концепт электромеханического узла</span>
+            <span>Под замену на CAD-разрез генератора</span>
+          </figcaption>
+        </figure>
+
+        <div class="nodes-list reveal">
+          <div class="node-row">
+            <span class="node-num">01 / КПД</span>
+            <h3 class="node-name">Генератор</h3>
+            <span class="node-stat">94% по ТЗ</span>
+            <p class="node-desc">Целевой КПД генератора по техническому заданию составляет 94%. В паре с приводом (98%) это даёт расчётный пиковый КПД модели 91%. Подлежит стендовой проверке.</p>
+          </div>
+          <div class="node-row">
+            <span class="node-num">02 / ХОД</span>
+            <h3 class="node-name">Прямой привод</h3>
+            <span class="node-stat">98% по ТЗ</span>
+            <p class="node-desc">Передаёт усилие от поплавка к генератору без промежуточных гидроконтуров высокого давления. Меньше звеньев означает меньше потерь и проще регламент.</p>
+          </div>
+          <div class="node-row">
+            <span class="node-num">03 / СРЕДА</span>
+            <h3 class="node-name">Морское исполнение</h3>
+            <span class="node-stat">Ресурс 20+ лет</span>
+            <p class="node-desc">Токоведущие части не погружены в воду. Класс защиты корпуса IP, материалы подшипников и паспортные параметры добавляются после утверждения конструкторской документации.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-stone" id="module">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="kicker">
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 12h12M4 12V6l4-3 4 3v6" stroke-width="1.4"/></svg>
+              Узел 02
+            </p>
+            <h2 class="display-h2">Модуль на пристани</h2>
+          </div>
+          <div class="section-head-right">
+            <p class="lead">Мощность станции набирается установкой одинаковых модулей в ряд вдоль действующего причала, мола или волнолома.</p>
+            <a class="btn btn-dark" href="./index.html#cycle">Смотреть цикл на главной <span class="arr">→</span></a>
+          </div>
+        </div>
+
+        <div class="spec-rows reveal">
+          <div class="spec-row">
+            <span class="spec-row-idx">01</span>
+            <strong class="spec-row-val">Поплавок</strong>
+            <h3 class="spec-row-title">Приём волны</h3>
+            <p class="spec-row-desc">Воспринимает вертикальный ход воды и передаёт усилие на привод. Габариты и водоизмещение уточняются по CAD-спецификации.</p>
+          </div>
+          <div class="spec-row">
+            <span class="spec-row-idx">02</span>
+            <strong class="spec-row-val">Стойки</strong>
+            <h3 class="spec-row-title">Противоштормовая защита</h3>
+            <p class="spec-row-desc">Направляющие удерживают поплавок при боковых ударах прибоя и позволяют перевести узел в защитное положение в сильный шторм.</p>
+          </div>
+          <div class="spec-row">
+            <span class="spec-row-idx">03</span>
+            <strong class="spec-row-val">Пристань</strong>
+            <h3 class="spec-row-title">Опора и кабель</h3>
+            <p class="spec-row-desc">Готовая бетонная стенка заменяет морской фундамент и упрощает кабельный вывод электроэнергии на берег.</p>
+          </div>
+        </div>
+
+        <figure class="studio-banner reveal">
+          <img src="./assets/coastal-pier-wide.jpg" alt="Концепт линии модулей на береговом волноломе" loading="lazy">
+          <figcaption class="studio-banner-caption">
+            <span>Концепт масштабирования вдоль бетонного волнолома</span>
+            <span>Под замену на привязку к площадке пилота</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-dark" style="padding-block:0">
+      <div class="wrap">
+        <div class="chapter-nav">
+          <a class="btn btn-outline-light" href="./technology.html">← Технология</a>
+          <a class="btn btn-accent" href="./simulation.html">Далее: Испытания <span class="arr">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-bottom">
+        <span>Волновой генератор · Глава 02 «Устройство»</span>
+        <span>Закрытый предпросмотр · Концепт-ассеты под замену на CAD</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
